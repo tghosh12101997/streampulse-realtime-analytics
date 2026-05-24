@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: streampulse
+    database: streampulse
+    schema: streampulse
+    tables:
+      - name: raw_events
+      - name: gdpr_deletion_requests
+      - name: deadletter_events

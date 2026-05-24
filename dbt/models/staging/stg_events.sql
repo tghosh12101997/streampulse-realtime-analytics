@@ -1,0 +1,19 @@
+SELECT
+    event_id,
+    event_type,
+    event_domain,
+    event_time,
+    ingest_time,
+    processing_lag_ms,
+    user_hash,
+    creator_id,
+    stream_id,
+    session_id,
+    country,
+    device,
+    category,
+    amount_eur,
+    message_length,
+    video_quality,
+    metadata
+FROM {{ source('streampulse', 'raw_events') }}

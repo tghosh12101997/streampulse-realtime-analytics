@@ -1,0 +1,11 @@
+streampulse:
+  target: dev
+  outputs:
+    dev:
+      type: clickhouse
+      schema: streampulse
+      host: localhost
+      port: 8123
+      user: streampulse
+      password: streampulse
+      secure: false
