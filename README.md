@@ -84,49 +84,49 @@ Save screenshots inside the project folder under `img/` using the filenames belo
 
 Real-time operational view of platform activity using ClickHouse ingest-time windows.
 
-![Live Ops Center](img/01-live-ops-center.png)
+![Live Ops Center](Img/01-live-ops-center.png)
 
 ### Creator Intelligence
 
 Creator-level revenue, engagement, chat activity, subscriptions, donations, and detailed trend inspection.
 
-![Creator Intelligence](img/02-creator-intelligence.png)
+![Creator Intelligence](Img/02-creator-intelligence.png)
 
 ### Investor Metrics
 
 Daily active users, paid users, revenue, ARPU, ARPPU, paid conversion, active creators, and active streams.
 
-![Investor Metrics](img/03-investor-metrics.png)
+![Investor Metrics](Img/03-investor-metrics.png)
 
 ### Stream Quality Monitoring
 
 Operational quality monitoring for buffering, quality switches, viewer joins, and streams with the most quality issues.
 
-![Stream Quality](img/04-stream-quality.png)
+![Stream Quality](Img/04-stream-quality.png)
 
 ### Audience Analytics
 
 Audience distribution by country, device, and content category.
 
-![Audience Analytics](img/05-audience-analytics.png)
+![Audience Analytics](Img/05-audience-analytics.png)
 
 ### GDPR & Data Governance
 
 Pseudonymized user tracking, deletion request audit, DLQ events, and privacy-aware analytics controls.
 
-![GDPR & Governance](img/06-gdpr-governance.png)
+![GDPR & Governance](Img/06-gdpr-governance.png)
 
 ### ML Feature Store
 
 Creator engagement features for future ML models.
 
-![ML Feature Store](img/07-feature-store.png)
+![ML Feature Store](Img/07-feature-store.png)
 
 ### Pipeline Health
 
 ClickHouse table inventory, raw events, mart rows, feature rows, DLQ count, and freshness checks.
 
-![Pipeline Health](img/08-pipeline-health.png)
+![Pipeline Health](Ímg/08-pipeline-health.png)
 
 ---
 
